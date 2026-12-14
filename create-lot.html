@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Crop Lot | FarmLink</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+  <a href="index.html" class="logo">🌾 FarmLink</a>
+  <button type="button" id="menu-btn" class="menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">☰</button>
+  <nav id="nav-menu">
+    <a href="index.html">Home</a>
+    <a href="market-prices.html">Market Prices</a>
+    <a href="buyers.html">Buyer Discovery</a>
+    <a href="how-it-works.html">How It Works</a>
+    <a href="create-lot.html" class="active" aria-current="page">Create Crop Lot</a>
+    <a href="transport.html">Transport</a>
+    <a href="payment.html">Payment Tracking</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+
+<main>
+<section id="create-lot" class="alt">
+  <h1>Create Crop Lot</h1>
+  <form id="lot-form" class="form" novalidate>
+    <label for="crop-name">Crop Name</label>
+    <input id="crop-name" type="text" placeholder="e.g. Tomato">
+    <label for="quantity">Quantity (kg)</label>
+    <input id="quantity" type="number" min="1" step="any">
+    <label for="quality">Quality Grade</label>
+    <select id="quality"><option value="">Select grade</option><option>A</option><option>B</option><option>C</option></select>
+    <label for="price">Expected Price (₹ per kg)</label>
+    <input id="price" type="number" min="1" step="any">
+    <label for="location">Location</label>
+    <input id="location" type="text" placeholder="Village or city">
+    <button type="submit" class="btn">Create Lot</button>
+    <p id="lot-message" class="message" role="status"></p>
+  </form>
+  <ul id="lot-list" class="list"></ul>
+</section>
+</main>
+
+<footer>© 2026 FarmLink. Frontend demo with sample data.</footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Market Prices | FarmLink</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+  <a href="index.html" class="logo">🌾 FarmLink</a>
+  <button type="button" id="menu-btn" class="menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">☰</button>
+  <nav id="nav-menu">
+    <a href="index.html">Home</a>
+    <a href="market-prices.html" class="active" aria-current="page">Market Prices</a>
+    <a href="buyers.html">Buyer Discovery</a>
+    <a href="how-it-works.html">How It Works</a>
+    <a href="create-lot.html">Create Crop Lot</a>
+    <a href="transport.html">Transport</a>
+    <a href="payment.html">Payment Tracking</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+
+<main>
+<section id="market">
+  <h1>Market Prices</h1>
+  <p class="intro">Sample data for demonstration. These are not live prices.</p>
+  <div class="grid">
+    <article class="card"><h3>🍅 Tomato</h3><p>Pune</p><p class="price">₹28/kg</p><p class="up">▲ +8%</p><button type="button" class="btn find-btn" data-crop="Tomato">Find Tomato buyers</button></article>
+    <article class="card"><h3>🧅 Onion</h3><p>Nashik</p><p class="price">₹32/kg</p><p class="down">▼ -3%</p><button type="button" class="btn find-btn" data-crop="Onion">Find Onion buyers</button></article>
+    <article class="card"><h3>🌾 Paddy</h3><p>Nagpur</p><p class="price">₹2,350/quintal</p><p class="up">▲ +5%</p><button type="button" class="btn find-btn" data-crop="Paddy">Find Paddy buyers</button></article>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 FarmLink. Frontend demo with sample data.</footer>
+<script src="script.js"></script>
+</body>
+</html>
